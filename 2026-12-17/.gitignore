@@ -1,9 +1,0 @@
-# 기본은 전부 제외하고, 아래 적은 파일만 올린다
-/*
-
-!/.gitignore
-
-# 완성 영상
-!/out/
-/out/*
-!/out/git-survival.mp4
